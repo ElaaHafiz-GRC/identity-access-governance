@@ -1,0 +1,18 @@
+{
+  "Dataset": "Northstar Paper / Synthetic",
+  "Report": "Manager certification report",
+  "Identity": "Avery Moss",
+  "Directory": "AD",
+  "Login": "ns1@example.invalid",
+  "Manager": "Finance lead",
+  "Employment": "Active",
+  "Account": "Enabled",
+  "Days idle": "13",
+  "Permissions": "View reports",
+  "Flags before": "Conflict",
+  "Flags now": "None",
+  "Outcome": "Joiner review",
+  "Reason": "Approved lifecycle event",
+  "Flagged accounts": "166 → 165",
+  "Session trail": "5 / Avery Moss / Joiner review / Approved lifecycle event | 4 / Avery Moss / Leaver review / Approved lifecycle event | 3 / Avery Moss / Mover review / Approved lifecycle event | 2 / Avery Moss / Certified / Finance maker confirmed | 1 / Avery Moss / Revoked Checker / Separate maker from approval"
+}
