@@ -16,6 +16,14 @@ Northstar Paper is fictional. This exercise uses synthetic data to demonstrate a
 
 Review legacy-import and the terminated account Rae Elm. In the local Grants tab revoke Old account, then disable the associated identity. Close the leaver ticket only after both actions. Next revoke the Checker grant for Avery Moss and inspect the payment conflict counter. Compare campaign completion with remaining exposure.
 
+## Snapshot findings
+
+Two enabled accounts lack an active employment link, one account combines payment creation and approval, and 159 grants await review. Flags can overlap on one identity.
+
+**Recommended next step** — Contain inappropriate access first, then reconcile the source directory and document the business decision. Prioritize administrator grants when scheduling reviews.
+
+These results describe the bundled synthetic exercise. Time-based values can change on local refresh or rebuild.
+
 ## Guided review
 
 1. Use the summary and chart to identify the largest concentration. Select a nonempty bar to inspect its records.
