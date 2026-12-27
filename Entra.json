@@ -1,0 +1,794 @@
+[
+  {
+    "id": 2,
+    "source": "Entra",
+    "login": "ns2@example.invalid",
+    "idle": 26
+  },
+  {
+    "id": 4,
+    "source": "Entra",
+    "login": "ns4@example.invalid",
+    "idle": 52
+  },
+  {
+    "id": 18,
+    "source": "Entra",
+    "login": "ns18@example.invalid",
+    "idle": 113
+  },
+  {
+    "id": 20,
+    "source": "Entra",
+    "login": "ns20@example.invalid",
+    "idle": 18
+  },
+  {
+    "id": 22,
+    "source": "Entra",
+    "login": "ns22@example.invalid",
+    "idle": 44
+  },
+  {
+    "id": 24,
+    "source": "Entra",
+    "login": "ns24@example.invalid",
+    "idle": 70
+  },
+  {
+    "id": 26,
+    "source": "Entra",
+    "login": "ns26@example.invalid",
+    "idle": 96
+  },
+  {
+    "id": 28,
+    "source": "Entra",
+    "login": "ns28@example.invalid",
+    "idle": 1
+  },
+  {
+    "id": 30,
+    "source": "Entra",
+    "login": "ns30@example.invalid",
+    "idle": 27
+  },
+  {
+    "id": 32,
+    "source": "Entra",
+    "login": "ns32@example.invalid",
+    "idle": 53
+  },
+  {
+    "id": 34,
+    "source": "Entra",
+    "login": "ns34@example.invalid",
+    "idle": 79
+  },
+  {
+    "id": 36,
+    "source": "Entra",
+    "login": "ns36@example.invalid",
+    "idle": 105
+  },
+  {
+    "id": 38,
+    "source": "Entra",
+    "login": "ns38@example.invalid",
+    "idle": 10
+  },
+  {
+    "id": 40,
+    "source": "Entra",
+    "login": "ns40@example.invalid",
+    "idle": 36
+  },
+  {
+    "id": 42,
+    "source": "Entra",
+    "login": "ns42@example.invalid",
+    "idle": 62
+  },
+  {
+    "id": 44,
+    "source": "Entra",
+    "login": "ns44@example.invalid",
+    "idle": 88
+  },
+  {
+    "id": 46,
+    "source": "Entra",
+    "login": "ns46@example.invalid",
+    "idle": 114
+  },
+  {
+    "id": 48,
+    "source": "Entra",
+    "login": "ns48@example.invalid",
+    "idle": 19
+  },
+  {
+    "id": 50,
+    "source": "Entra",
+    "login": "ns50@example.invalid",
+    "idle": 45
+  },
+  {
+    "id": 52,
+    "source": "Entra",
+    "login": "ns52@example.invalid",
+    "idle": 71
+  },
+  {
+    "id": 54,
+    "source": "Entra",
+    "login": "ns54@example.invalid",
+    "idle": 97
+  },
+  {
+    "id": 56,
+    "source": "Entra",
+    "login": "ns56@example.invalid",
+    "idle": 2
+  },
+  {
+    "id": 58,
+    "source": "Entra",
+    "login": "ns58@example.invalid",
+    "idle": 28
+  },
+  {
+    "id": 60,
+    "source": "Entra",
+    "login": "ns60@example.invalid",
+    "idle": 54
+  },
+  {
+    "id": 62,
+    "source": "Entra",
+    "login": "ns62@example.invalid",
+    "idle": 80
+  },
+  {
+    "id": 64,
+    "source": "Entra",
+    "login": "ns64@example.invalid",
+    "idle": 106
+  },
+  {
+    "id": 114,
+    "source": "Entra",
+    "login": "ns114@example.invalid",
+    "idle": 30
+  },
+  {
+    "id": 116,
+    "source": "Entra",
+    "login": "ns116@example.invalid",
+    "idle": 56
+  },
+  {
+    "id": 118,
+    "source": "Entra",
+    "login": "ns118@example.invalid",
+    "idle": 82
+  },
+  {
+    "id": 120,
+    "source": "Entra",
+    "login": "ns120@example.invalid",
+    "idle": 108
+  },
+  {
+    "id": 122,
+    "source": "Entra",
+    "login": "ns122@example.invalid",
+    "idle": 13
+  },
+  {
+    "id": 124,
+    "source": "Entra",
+    "login": "ns124@example.invalid",
+    "idle": 39
+  },
+  {
+    "id": 126,
+    "source": "Entra",
+    "login": "ns126@example.invalid",
+    "idle": 65
+  },
+  {
+    "id": 128,
+    "source": "Entra",
+    "login": "ns128@example.invalid",
+    "idle": 91
+  },
+  {
+    "id": 130,
+    "source": "Entra",
+    "login": "ns130@example.invalid",
+    "idle": 117
+  },
+  {
+    "id": 132,
+    "source": "Entra",
+    "login": "ns132@example.invalid",
+    "idle": 22
+  },
+  {
+    "id": 134,
+    "source": "Entra",
+    "login": "ns134@example.invalid",
+    "idle": 48
+  },
+  {
+    "id": 136,
+    "source": "Entra",
+    "login": "ns136@example.invalid",
+    "idle": 74
+  },
+  {
+    "id": 138,
+    "source": "Entra",
+    "login": "ns138@example.invalid",
+    "idle": 100
+  },
+  {
+    "id": 140,
+    "source": "Entra",
+    "login": "ns140@example.invalid",
+    "idle": 5
+  },
+  {
+    "id": 142,
+    "source": "Entra",
+    "login": "ns142@example.invalid",
+    "idle": 31
+  },
+  {
+    "id": 144,
+    "source": "Entra",
+    "login": "ns144@example.invalid",
+    "idle": 57
+  },
+  {
+    "id": 146,
+    "source": "Entra",
+    "login": "ns146@example.invalid",
+    "idle": 83
+  },
+  {
+    "id": 148,
+    "source": "Entra",
+    "login": "ns148@example.invalid",
+    "idle": 109
+  },
+  {
+    "id": 150,
+    "source": "Entra",
+    "login": "ns150@example.invalid",
+    "idle": 14
+  },
+  {
+    "id": 152,
+    "source": "Entra",
+    "login": "ns152@example.invalid",
+    "idle": 40
+  },
+  {
+    "id": 154,
+    "source": "Entra",
+    "login": "ns154@example.invalid",
+    "idle": 66
+  },
+  {
+    "id": 156,
+    "source": "Entra",
+    "login": "ns156@example.invalid",
+    "idle": 92
+  },
+  {
+    "id": 158,
+    "source": "Entra",
+    "login": "ns158@example.invalid",
+    "idle": 118
+  },
+  {
+    "id": 208,
+    "source": "Entra",
+    "login": "ns208@example.invalid",
+    "idle": 42
+  },
+  {
+    "id": 210,
+    "source": "Entra",
+    "login": "ns210@example.invalid",
+    "idle": 68
+  },
+  {
+    "id": 212,
+    "source": "Entra",
+    "login": "ns212@example.invalid",
+    "idle": 94
+  },
+  {
+    "id": 214,
+    "source": "Entra",
+    "login": "ns214@example.invalid",
+    "idle": 120
+  },
+  {
+    "id": 216,
+    "source": "Entra",
+    "login": "ns216@example.invalid",
+    "idle": 25
+  },
+  {
+    "id": 218,
+    "source": "Entra",
+    "login": "ns218@example.invalid",
+    "idle": 51
+  },
+  {
+    "id": 220,
+    "source": "Entra",
+    "login": "ns220@example.invalid",
+    "idle": 77
+  },
+  {
+    "id": 222,
+    "source": "Entra",
+    "login": "ns222@example.invalid",
+    "idle": 103
+  },
+  {
+    "id": 224,
+    "source": "Entra",
+    "login": "ns224@example.invalid",
+    "idle": 8
+  },
+  {
+    "id": 226,
+    "source": "Entra",
+    "login": "ns226@example.invalid",
+    "idle": 34
+  },
+  {
+    "id": 228,
+    "source": "Entra",
+    "login": "ns228@example.invalid",
+    "idle": 60
+  },
+  {
+    "id": 230,
+    "source": "Entra",
+    "login": "ns230@example.invalid",
+    "idle": 86
+  },
+  {
+    "id": 232,
+    "source": "Entra",
+    "login": "ns232@example.invalid",
+    "idle": 112
+  },
+  {
+    "id": 234,
+    "source": "Entra",
+    "login": "ns234@example.invalid",
+    "idle": 17
+  },
+  {
+    "id": 236,
+    "source": "Entra",
+    "login": "ns236@example.invalid",
+    "idle": 43
+  },
+  {
+    "id": 238,
+    "source": "Entra",
+    "login": "ns238@example.invalid",
+    "idle": 69
+  },
+  {
+    "id": 240,
+    "source": "Entra",
+    "login": "ns240@example.invalid",
+    "idle": 95
+  },
+  {
+    "id": 242,
+    "source": "Entra",
+    "login": "ns242@example.invalid",
+    "idle": 0
+  },
+  {
+    "id": 244,
+    "source": "Entra",
+    "login": "ns244@example.invalid",
+    "idle": 26
+  },
+  {
+    "id": 246,
+    "source": "Entra",
+    "login": "ns246@example.invalid",
+    "idle": 52
+  },
+  {
+    "id": 248,
+    "source": "Entra",
+    "login": "ns248@example.invalid",
+    "idle": 78
+  },
+  {
+    "id": 250,
+    "source": "Entra",
+    "login": "ns250@example.invalid",
+    "idle": 104
+  },
+  {
+    "id": 252,
+    "source": "Entra",
+    "login": "ns252@example.invalid",
+    "idle": 9
+  },
+  {
+    "id": 302,
+    "source": "Entra",
+    "login": "ns302@example.invalid",
+    "idle": 54
+  },
+  {
+    "id": 304,
+    "source": "Entra",
+    "login": "ns304@example.invalid",
+    "idle": 80
+  },
+  {
+    "id": 306,
+    "source": "Entra",
+    "login": "ns306@example.invalid",
+    "idle": 106
+  },
+  {
+    "id": 308,
+    "source": "Entra",
+    "login": "ns308@example.invalid",
+    "idle": 11
+  },
+  {
+    "id": 310,
+    "source": "Entra",
+    "login": "ns310@example.invalid",
+    "idle": 37
+  },
+  {
+    "id": 312,
+    "source": "Entra",
+    "login": "ns312@example.invalid",
+    "idle": 63
+  },
+  {
+    "id": 314,
+    "source": "Entra",
+    "login": "ns314@example.invalid",
+    "idle": 89
+  },
+  {
+    "id": 316,
+    "source": "Entra",
+    "login": "ns316@example.invalid",
+    "idle": 115
+  },
+  {
+    "id": 318,
+    "source": "Entra",
+    "login": "ns318@example.invalid",
+    "idle": 20
+  },
+  {
+    "id": 320,
+    "source": "Entra",
+    "login": "ns320@example.invalid",
+    "idle": 46
+  },
+  {
+    "id": 322,
+    "source": "Entra",
+    "login": "ns322@example.invalid",
+    "idle": 72
+  },
+  {
+    "id": 324,
+    "source": "Entra",
+    "login": "ns324@example.invalid",
+    "idle": 98
+  },
+  {
+    "id": 326,
+    "source": "Entra",
+    "login": "ns326@example.invalid",
+    "idle": 3
+  },
+  {
+    "id": 328,
+    "source": "Entra",
+    "login": "ns328@example.invalid",
+    "idle": 29
+  },
+  {
+    "id": 330,
+    "source": "Entra",
+    "login": "ns330@example.invalid",
+    "idle": 55
+  },
+  {
+    "id": 332,
+    "source": "Entra",
+    "login": "ns332@example.invalid",
+    "idle": 81
+  },
+  {
+    "id": 334,
+    "source": "Entra",
+    "login": "ns334@example.invalid",
+    "idle": 107
+  },
+  {
+    "id": 336,
+    "source": "Entra",
+    "login": "ns336@example.invalid",
+    "idle": 12
+  },
+  {
+    "id": 338,
+    "source": "Entra",
+    "login": "ns338@example.invalid",
+    "idle": 38
+  },
+  {
+    "id": 340,
+    "source": "Entra",
+    "login": "ns340@example.invalid",
+    "idle": 64
+  },
+  {
+    "id": 342,
+    "source": "Entra",
+    "login": "ns342@example.invalid",
+    "idle": 90
+  },
+  {
+    "id": 344,
+    "source": "Entra",
+    "login": "ns344@example.invalid",
+    "idle": 116
+  },
+  {
+    "id": 346,
+    "source": "Entra",
+    "login": "ns346@example.invalid",
+    "idle": 21
+  },
+  {
+    "id": 396,
+    "source": "Entra",
+    "login": "ns396@example.invalid",
+    "idle": 66
+  },
+  {
+    "id": 398,
+    "source": "Entra",
+    "login": "ns398@example.invalid",
+    "idle": 92
+  },
+  {
+    "id": 400,
+    "source": "Entra",
+    "login": "ns400@example.invalid",
+    "idle": 118
+  },
+  {
+    "id": 402,
+    "source": "Entra",
+    "login": "ns402@example.invalid",
+    "idle": 23
+  },
+  {
+    "id": 404,
+    "source": "Entra",
+    "login": "ns404@example.invalid",
+    "idle": 49
+  },
+  {
+    "id": 406,
+    "source": "Entra",
+    "login": "ns406@example.invalid",
+    "idle": 75
+  },
+  {
+    "id": 408,
+    "source": "Entra",
+    "login": "ns408@example.invalid",
+    "idle": 101
+  },
+  {
+    "id": 410,
+    "source": "Entra",
+    "login": "ns410@example.invalid",
+    "idle": 6
+  },
+  {
+    "id": 412,
+    "source": "Entra",
+    "login": "ns412@example.invalid",
+    "idle": 32
+  },
+  {
+    "id": 414,
+    "source": "Entra",
+    "login": "ns414@example.invalid",
+    "idle": 58
+  },
+  {
+    "id": 416,
+    "source": "Entra",
+    "login": "ns416@example.invalid",
+    "idle": 84
+  },
+  {
+    "id": 418,
+    "source": "Entra",
+    "login": "ns418@example.invalid",
+    "idle": 110
+  },
+  {
+    "id": 420,
+    "source": "Entra",
+    "login": "ns420@example.invalid",
+    "idle": 15
+  },
+  {
+    "id": 422,
+    "source": "Entra",
+    "login": "ns422@example.invalid",
+    "idle": 41
+  },
+  {
+    "id": 424,
+    "source": "Entra",
+    "login": "ns424@example.invalid",
+    "idle": 67
+  },
+  {
+    "id": 426,
+    "source": "Entra",
+    "login": "ns426@example.invalid",
+    "idle": 93
+  },
+  {
+    "id": 428,
+    "source": "Entra",
+    "login": "ns428@example.invalid",
+    "idle": 119
+  },
+  {
+    "id": 430,
+    "source": "Entra",
+    "login": "ns430@example.invalid",
+    "idle": 24
+  },
+  {
+    "id": 432,
+    "source": "Entra",
+    "login": "ns432@example.invalid",
+    "idle": 50
+  },
+  {
+    "id": 434,
+    "source": "Entra",
+    "login": "ns434@example.invalid",
+    "idle": 76
+  },
+  {
+    "id": 436,
+    "source": "Entra",
+    "login": "ns436@example.invalid",
+    "idle": 102
+  },
+  {
+    "id": 438,
+    "source": "Entra",
+    "login": "ns438@example.invalid",
+    "idle": 7
+  },
+  {
+    "id": 440,
+    "source": "Entra",
+    "login": "ns440@example.invalid",
+    "idle": 33
+  },
+  {
+    "id": 490,
+    "source": "Entra",
+    "login": "ns490@example.invalid",
+    "idle": 78
+  },
+  {
+    "id": 492,
+    "source": "Entra",
+    "login": "ns492@example.invalid",
+    "idle": 104
+  },
+  {
+    "id": 494,
+    "source": "Entra",
+    "login": "ns494@example.invalid",
+    "idle": 9
+  },
+  {
+    "id": 496,
+    "source": "Entra",
+    "login": "ns496@example.invalid",
+    "idle": 35
+  },
+  {
+    "id": 498,
+    "source": "Entra",
+    "login": "ns498@example.invalid",
+    "idle": 61
+  },
+  {
+    "id": 500,
+    "source": "Entra",
+    "login": "ns500@example.invalid",
+    "idle": 87
+  },
+  {
+    "id": 502,
+    "source": "Entra",
+    "login": "ns502@example.invalid",
+    "idle": 113
+  },
+  {
+    "id": 504,
+    "source": "Entra",
+    "login": "ns504@example.invalid",
+    "idle": 18
+  },
+  {
+    "id": 506,
+    "source": "Entra",
+    "login": "ns506@example.invalid",
+    "idle": 44
+  },
+  {
+    "id": 508,
+    "source": "Entra",
+    "login": "ns508@example.invalid",
+    "idle": 70
+  },
+  {
+    "id": 510,
+    "source": "Entra",
+    "login": "ns510@example.invalid",
+    "idle": 96
+  },
+  {
+    "id": 512,
+    "source": "Entra",
+    "login": "ns512@example.invalid",
+    "idle": 1
+  },
+  {
+    "id": 514,
+    "source": "Entra",
+    "login": "ns514@example.invalid",
+    "idle": 27
+  },
+  {
+    "id": 516,
+    "source": "Entra",
+    "login": "ns516@example.invalid",
+    "idle": 53
+  }
+]

@@ -1,0 +1,710 @@
+[
+  {
+    "id": 1,
+    "source": "AD",
+    "login": "ns1@example.invalid",
+    "idle": 13
+  },
+  {
+    "id": 3,
+    "source": "AD",
+    "login": "ns3@example.invalid",
+    "idle": 39
+  },
+  {
+    "id": 5,
+    "source": "AD",
+    "login": "ns5@example.invalid",
+    "idle": 65
+  },
+  {
+    "id": 67,
+    "source": "AD",
+    "login": "ns67@example.invalid",
+    "idle": 24
+  },
+  {
+    "id": 69,
+    "source": "AD",
+    "login": "ns69@example.invalid",
+    "idle": 50
+  },
+  {
+    "id": 71,
+    "source": "AD",
+    "login": "ns71@example.invalid",
+    "idle": 76
+  },
+  {
+    "id": 73,
+    "source": "AD",
+    "login": "ns73@example.invalid",
+    "idle": 102
+  },
+  {
+    "id": 75,
+    "source": "AD",
+    "login": "ns75@example.invalid",
+    "idle": 7
+  },
+  {
+    "id": 77,
+    "source": "AD",
+    "login": "ns77@example.invalid",
+    "idle": 33
+  },
+  {
+    "id": 79,
+    "source": "AD",
+    "login": "ns79@example.invalid",
+    "idle": 59
+  },
+  {
+    "id": 81,
+    "source": "AD",
+    "login": "ns81@example.invalid",
+    "idle": 85
+  },
+  {
+    "id": 83,
+    "source": "AD",
+    "login": "ns83@example.invalid",
+    "idle": 111
+  },
+  {
+    "id": 85,
+    "source": "AD",
+    "login": "ns85@example.invalid",
+    "idle": 16
+  },
+  {
+    "id": 87,
+    "source": "AD",
+    "login": "ns87@example.invalid",
+    "idle": 42
+  },
+  {
+    "id": 89,
+    "source": "AD",
+    "login": "ns89@example.invalid",
+    "idle": 68
+  },
+  {
+    "id": 91,
+    "source": "AD",
+    "login": "ns91@example.invalid",
+    "idle": 94
+  },
+  {
+    "id": 93,
+    "source": "AD",
+    "login": "ns93@example.invalid",
+    "idle": 120
+  },
+  {
+    "id": 95,
+    "source": "AD",
+    "login": "ns95@example.invalid",
+    "idle": 25
+  },
+  {
+    "id": 97,
+    "source": "AD",
+    "login": "ns97@example.invalid",
+    "idle": 51
+  },
+  {
+    "id": 99,
+    "source": "AD",
+    "login": "ns99@example.invalid",
+    "idle": 77
+  },
+  {
+    "id": 101,
+    "source": "AD",
+    "login": "ns101@example.invalid",
+    "idle": 103
+  },
+  {
+    "id": 103,
+    "source": "AD",
+    "login": "ns103@example.invalid",
+    "idle": 8
+  },
+  {
+    "id": 105,
+    "source": "AD",
+    "login": "ns105@example.invalid",
+    "idle": 34
+  },
+  {
+    "id": 107,
+    "source": "AD",
+    "login": "ns107@example.invalid",
+    "idle": 60
+  },
+  {
+    "id": 109,
+    "source": "AD",
+    "login": "ns109@example.invalid",
+    "idle": 86
+  },
+  {
+    "id": 111,
+    "source": "AD",
+    "login": "ns111@example.invalid",
+    "idle": 112
+  },
+  {
+    "id": 161,
+    "source": "AD",
+    "login": "ns161@example.invalid",
+    "idle": 36
+  },
+  {
+    "id": 163,
+    "source": "AD",
+    "login": "ns163@example.invalid",
+    "idle": 62
+  },
+  {
+    "id": 165,
+    "source": "AD",
+    "login": "ns165@example.invalid",
+    "idle": 88
+  },
+  {
+    "id": 167,
+    "source": "AD",
+    "login": "ns167@example.invalid",
+    "idle": 114
+  },
+  {
+    "id": 169,
+    "source": "AD",
+    "login": "ns169@example.invalid",
+    "idle": 19
+  },
+  {
+    "id": 171,
+    "source": "AD",
+    "login": "ns171@example.invalid",
+    "idle": 45
+  },
+  {
+    "id": 173,
+    "source": "AD",
+    "login": "ns173@example.invalid",
+    "idle": 71
+  },
+  {
+    "id": 175,
+    "source": "AD",
+    "login": "ns175@example.invalid",
+    "idle": 97
+  },
+  {
+    "id": 177,
+    "source": "AD",
+    "login": "ns177@example.invalid",
+    "idle": 2
+  },
+  {
+    "id": 179,
+    "source": "AD",
+    "login": "ns179@example.invalid",
+    "idle": 28
+  },
+  {
+    "id": 181,
+    "source": "AD",
+    "login": "ns181@example.invalid",
+    "idle": 54
+  },
+  {
+    "id": 183,
+    "source": "AD",
+    "login": "ns183@example.invalid",
+    "idle": 80
+  },
+  {
+    "id": 185,
+    "source": "AD",
+    "login": "ns185@example.invalid",
+    "idle": 106
+  },
+  {
+    "id": 187,
+    "source": "AD",
+    "login": "ns187@example.invalid",
+    "idle": 11
+  },
+  {
+    "id": 189,
+    "source": "AD",
+    "login": "ns189@example.invalid",
+    "idle": 37
+  },
+  {
+    "id": 191,
+    "source": "AD",
+    "login": "ns191@example.invalid",
+    "idle": 63
+  },
+  {
+    "id": 193,
+    "source": "AD",
+    "login": "ns193@example.invalid",
+    "idle": 89
+  },
+  {
+    "id": 195,
+    "source": "AD",
+    "login": "ns195@example.invalid",
+    "idle": 115
+  },
+  {
+    "id": 197,
+    "source": "AD",
+    "login": "ns197@example.invalid",
+    "idle": 20
+  },
+  {
+    "id": 199,
+    "source": "AD",
+    "login": "ns199@example.invalid",
+    "idle": 46
+  },
+  {
+    "id": 201,
+    "source": "AD",
+    "login": "ns201@example.invalid",
+    "idle": 72
+  },
+  {
+    "id": 203,
+    "source": "AD",
+    "login": "ns203@example.invalid",
+    "idle": 98
+  },
+  {
+    "id": 205,
+    "source": "AD",
+    "login": "ns205@example.invalid",
+    "idle": 3
+  },
+  {
+    "id": 255,
+    "source": "AD",
+    "login": "ns255@example.invalid",
+    "idle": 48
+  },
+  {
+    "id": 257,
+    "source": "AD",
+    "login": "ns257@example.invalid",
+    "idle": 74
+  },
+  {
+    "id": 259,
+    "source": "AD",
+    "login": "ns259@example.invalid",
+    "idle": 100
+  },
+  {
+    "id": 261,
+    "source": "AD",
+    "login": "ns261@example.invalid",
+    "idle": 5
+  },
+  {
+    "id": 263,
+    "source": "AD",
+    "login": "ns263@example.invalid",
+    "idle": 31
+  },
+  {
+    "id": 265,
+    "source": "AD",
+    "login": "ns265@example.invalid",
+    "idle": 57
+  },
+  {
+    "id": 267,
+    "source": "AD",
+    "login": "ns267@example.invalid",
+    "idle": 83
+  },
+  {
+    "id": 269,
+    "source": "AD",
+    "login": "ns269@example.invalid",
+    "idle": 109
+  },
+  {
+    "id": 271,
+    "source": "AD",
+    "login": "ns271@example.invalid",
+    "idle": 14
+  },
+  {
+    "id": 273,
+    "source": "AD",
+    "login": "ns273@example.invalid",
+    "idle": 40
+  },
+  {
+    "id": 275,
+    "source": "AD",
+    "login": "ns275@example.invalid",
+    "idle": 66
+  },
+  {
+    "id": 277,
+    "source": "AD",
+    "login": "ns277@example.invalid",
+    "idle": 92
+  },
+  {
+    "id": 279,
+    "source": "AD",
+    "login": "ns279@example.invalid",
+    "idle": 118
+  },
+  {
+    "id": 281,
+    "source": "AD",
+    "login": "ns281@example.invalid",
+    "idle": 23
+  },
+  {
+    "id": 283,
+    "source": "AD",
+    "login": "ns283@example.invalid",
+    "idle": 49
+  },
+  {
+    "id": 285,
+    "source": "AD",
+    "login": "ns285@example.invalid",
+    "idle": 75
+  },
+  {
+    "id": 287,
+    "source": "AD",
+    "login": "ns287@example.invalid",
+    "idle": 101
+  },
+  {
+    "id": 289,
+    "source": "AD",
+    "login": "ns289@example.invalid",
+    "idle": 6
+  },
+  {
+    "id": 291,
+    "source": "AD",
+    "login": "ns291@example.invalid",
+    "idle": 32
+  },
+  {
+    "id": 293,
+    "source": "AD",
+    "login": "ns293@example.invalid",
+    "idle": 58
+  },
+  {
+    "id": 295,
+    "source": "AD",
+    "login": "ns295@example.invalid",
+    "idle": 84
+  },
+  {
+    "id": 297,
+    "source": "AD",
+    "login": "ns297@example.invalid",
+    "idle": 110
+  },
+  {
+    "id": 299,
+    "source": "AD",
+    "login": "ns299@example.invalid",
+    "idle": 15
+  },
+  {
+    "id": 349,
+    "source": "AD",
+    "login": "ns349@example.invalid",
+    "idle": 60
+  },
+  {
+    "id": 351,
+    "source": "AD",
+    "login": "ns351@example.invalid",
+    "idle": 86
+  },
+  {
+    "id": 353,
+    "source": "AD",
+    "login": "ns353@example.invalid",
+    "idle": 112
+  },
+  {
+    "id": 355,
+    "source": "AD",
+    "login": "ns355@example.invalid",
+    "idle": 17
+  },
+  {
+    "id": 357,
+    "source": "AD",
+    "login": "ns357@example.invalid",
+    "idle": 43
+  },
+  {
+    "id": 359,
+    "source": "AD",
+    "login": "ns359@example.invalid",
+    "idle": 69
+  },
+  {
+    "id": 361,
+    "source": "AD",
+    "login": "ns361@example.invalid",
+    "idle": 95
+  },
+  {
+    "id": 363,
+    "source": "AD",
+    "login": "ns363@example.invalid",
+    "idle": 0
+  },
+  {
+    "id": 365,
+    "source": "AD",
+    "login": "ns365@example.invalid",
+    "idle": 26
+  },
+  {
+    "id": 367,
+    "source": "AD",
+    "login": "ns367@example.invalid",
+    "idle": 52
+  },
+  {
+    "id": 369,
+    "source": "AD",
+    "login": "ns369@example.invalid",
+    "idle": 78
+  },
+  {
+    "id": 371,
+    "source": "AD",
+    "login": "ns371@example.invalid",
+    "idle": 104
+  },
+  {
+    "id": 373,
+    "source": "AD",
+    "login": "ns373@example.invalid",
+    "idle": 9
+  },
+  {
+    "id": 375,
+    "source": "AD",
+    "login": "ns375@example.invalid",
+    "idle": 35
+  },
+  {
+    "id": 377,
+    "source": "AD",
+    "login": "ns377@example.invalid",
+    "idle": 61
+  },
+  {
+    "id": 379,
+    "source": "AD",
+    "login": "ns379@example.invalid",
+    "idle": 87
+  },
+  {
+    "id": 381,
+    "source": "AD",
+    "login": "ns381@example.invalid",
+    "idle": 113
+  },
+  {
+    "id": 383,
+    "source": "AD",
+    "login": "ns383@example.invalid",
+    "idle": 18
+  },
+  {
+    "id": 385,
+    "source": "AD",
+    "login": "ns385@example.invalid",
+    "idle": 44
+  },
+  {
+    "id": 387,
+    "source": "AD",
+    "login": "ns387@example.invalid",
+    "idle": 70
+  },
+  {
+    "id": 389,
+    "source": "AD",
+    "login": "ns389@example.invalid",
+    "idle": 96
+  },
+  {
+    "id": 391,
+    "source": "AD",
+    "login": "ns391@example.invalid",
+    "idle": 1
+  },
+  {
+    "id": 393,
+    "source": "AD",
+    "login": "ns393@example.invalid",
+    "idle": 27
+  },
+  {
+    "id": 443,
+    "source": "AD",
+    "login": "ns443@example.invalid",
+    "idle": 72
+  },
+  {
+    "id": 445,
+    "source": "AD",
+    "login": "ns445@example.invalid",
+    "idle": 98
+  },
+  {
+    "id": 447,
+    "source": "AD",
+    "login": "ns447@example.invalid",
+    "idle": 3
+  },
+  {
+    "id": 449,
+    "source": "AD",
+    "login": "ns449@example.invalid",
+    "idle": 29
+  },
+  {
+    "id": 451,
+    "source": "AD",
+    "login": "ns451@example.invalid",
+    "idle": 55
+  },
+  {
+    "id": 453,
+    "source": "AD",
+    "login": "ns453@example.invalid",
+    "idle": 81
+  },
+  {
+    "id": 455,
+    "source": "AD",
+    "login": "ns455@example.invalid",
+    "idle": 107
+  },
+  {
+    "id": 457,
+    "source": "AD",
+    "login": "ns457@example.invalid",
+    "idle": 12
+  },
+  {
+    "id": 459,
+    "source": "AD",
+    "login": "ns459@example.invalid",
+    "idle": 38
+  },
+  {
+    "id": 461,
+    "source": "AD",
+    "login": "ns461@example.invalid",
+    "idle": 64
+  },
+  {
+    "id": 463,
+    "source": "AD",
+    "login": "ns463@example.invalid",
+    "idle": 90
+  },
+  {
+    "id": 465,
+    "source": "AD",
+    "login": "ns465@example.invalid",
+    "idle": 116
+  },
+  {
+    "id": 467,
+    "source": "AD",
+    "login": "ns467@example.invalid",
+    "idle": 21
+  },
+  {
+    "id": 469,
+    "source": "AD",
+    "login": "ns469@example.invalid",
+    "idle": 47
+  },
+  {
+    "id": 471,
+    "source": "AD",
+    "login": "ns471@example.invalid",
+    "idle": 73
+  },
+  {
+    "id": 473,
+    "source": "AD",
+    "login": "ns473@example.invalid",
+    "idle": 99
+  },
+  {
+    "id": 475,
+    "source": "AD",
+    "login": "ns475@example.invalid",
+    "idle": 4
+  },
+  {
+    "id": 477,
+    "source": "AD",
+    "login": "ns477@example.invalid",
+    "idle": 30
+  },
+  {
+    "id": 479,
+    "source": "AD",
+    "login": "ns479@example.invalid",
+    "idle": 56
+  },
+  {
+    "id": 481,
+    "source": "AD",
+    "login": "ns481@example.invalid",
+    "idle": 82
+  },
+  {
+    "id": 483,
+    "source": "AD",
+    "login": "ns483@example.invalid",
+    "idle": 108
+  },
+  {
+    "id": 485,
+    "source": "AD",
+    "login": "ns485@example.invalid",
+    "idle": 13
+  },
+  {
+    "id": 487,
+    "source": "AD",
+    "login": "ns487@example.invalid",
+    "idle": 39
+  }
+]
