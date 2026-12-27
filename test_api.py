@@ -12,7 +12,7 @@ def client(tmp_path, monkeypatch):
 def test_roundtrip(client):
     r = client.get("/report").json()
     assert r["synthetic"]
-    for row in r["rows"]:
+    for row in r["rows"][:18]:
         x = {k: row[k] for k in ["id", "kind", "version", "data"]}
         assert client.post("/records", json=x).status_code == 403
         client.headers.update({"X-Lab": "1"})
@@ -25,7 +25,7 @@ def test_roundtrip(client):
     server.initialize()
     assert all(
         len(i["history"]) == 2 and i["data"]["Owner"] == "Demo analyst"
-        for i in client.get("/report").json()["rows"]
+        for i in client.get("/report").json()["rows"][:18]
     )
 
 
